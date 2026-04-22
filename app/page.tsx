@@ -59,6 +59,13 @@ export default function Home() {
           </p>
         </div>
       </section>
+      <a
+        href="https://t.me/ShweD2005"
+        target="_blank"
+        className="bg-blue-500 text-white px-6 py-3 rounded-lg hover:bg-blue-600 transition"
+      >
+        Написать в Telegram
+      </a>
       {/* Секция "Преимущества" */}
       <section className="min-h-screen bg-gray-100 flex items-center justify-center px-4">
         <div className="max-w-6xl text-center">
