@@ -5,7 +5,19 @@ export const metadata: Metadata = {
   title: "Создаю сайты, которые работают",
   description:
     "Разработка сайтов под ключ. Быстро, качественно, с заботой о вашем бизнесе.",
-  generator: "ShweD2005",
+  openGraph: {
+    title: "Создаю сайты, которые работают",
+    description:
+      "Разработка сайтов под ключ. Next.js, Tailwind CSS, TypeScript.",
+    url: "https://my-first-client-phi.vercel.app",
+    siteName: "ShweD2005",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Создаю сайты, которые работают",
+    description: "Разработка сайтов под ключ. Быстро, качественно.",
+  },
 };
 
 export default function RootLayout({
