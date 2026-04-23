@@ -1,14 +1,21 @@
 "use client";
 
+import { motion } from "framer-motion";
+
 export default function Home() {
   const handleClick = () => {
-    alert("Свяжитесь со мной в Telegram: @ShweetD2005");
+    alert("Свяжитесь со мной в Telegram: @ShweD2005");
   };
 
   return (
     <>
-      {/* Hero секция */}
-      <main className="min-h-screen bg-gradient-to-br from-blue-500 to-purple-600 flex items-center justify-center">
+      {/* Hero секция с анимацией */}
+      <motion.div
+        initial={{ opacity: 0, y: 50 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ duration: 0.8 }}
+        className="min-h-screen bg-gradient-to-br from-blue-500 to-purple-600 flex items-center justify-center"
+      >
         <div className="text-center text-white px-4">
           <h1 className="text-5xl md:text-6xl font-bold mb-4">
             Создаю сайты, которые работают
@@ -23,9 +30,9 @@ export default function Home() {
             Заказать сайт
           </button>
         </div>
-      </main>
+      </motion.div>
 
-      {/* Секция "Обо мне" */}
+      {/* Секция "Обо мне" (твой дизайн) */}
       <section className="min-h-screen bg-gray-50 flex items-center justify-center px-4">
         <div className="max-w-3xl text-center">
           <h2 className="text-4xl font-bold text-gray-900 mb-6">
@@ -42,54 +49,54 @@ export default function Home() {
           </p>
         </div>
       </section>
-      {/* Секция "Обо мне" */}
-      <section>...</section>
 
-      {/* Секция "Контакты" */}
-      <section className="min-h-screen bg-black flex items-center justify-center px-4">
-        <div className="max-w-2xl text-center">
-          <h2 className="text-4xl font-bold text-amber-50 mb-6">
+      {/* Секция "Контакты" (твой дизайн, исправлен ник) */}
+      <section className="min-h-screen bg-gray-900 flex items-center justify-center px-4">
+        <div className="text-center">
+          <h2 className="text-4xl font-bold text-white mb-6">
             Свяжитесь со мной
           </h2>
-          <p className="text-lg text-amber-50 mb-8">
-            Telegram: <span className="font-bold">@ShweetD2005</span>
+          <p className="text-lg text-gray-300 mb-2">
+            Telegram: <span className="font-bold text-white">@ShweD2005</span>
           </p>
-          <p className="text-lg text-amber-50">
-            Email: <span className="font-bold">danmastvfgjx@gmail.com</span>
+          <p className="text-lg text-gray-300">
+            Email:{" "}
+            <span className="font-bold text-white">danmastvfgjx@gmail.com</span>
           </p>
+          <a
+            href="https://t.me/ShweD2005"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-block mt-8 bg-blue-500 text-white px-6 py-3 rounded-lg hover:bg-blue-600 transition"
+          >
+            Написать в Telegram
+          </a>
         </div>
       </section>
-      <a
-        href="https://t.me/ShweD2005"
-        target="_blank"
-        className="bg-blue-500 text-white px-6 py-3 rounded-lg hover:bg-blue-600 transition"
-      >
-        Написать в Telegram
-      </a>
-      {/* Секция "Преимущества" */}
-      <section className="min-h-screen bg-gray-100 flex items-center justify-center px-4">
-        <div className="max-w-6xl text-center">
-          <h2 className="text-4xl font-bold text-gray-900 mb-12">
+
+      {/* Секция "Преимущества" (ТВОИ чёрные карточки с белым текстом) */}
+      <section className="min-h-screen bg-white flex items-center justify-center px-4">
+        <div className="max-w-6xl w-full">
+          <h2 className="text-4xl font-bold text-center text-gray-900 mb-12">
             Почему выбирают меня
           </h2>
           <div className="grid md:grid-cols-3 gap-8">
-            <div className="bg-black p-6 rounded-xl">
-              <h3 className="text-4xl text-amber-50 font-bold mb-2">Быстро</h3>
-              <p className="text-amber-50">Сайт за 3-5 дней, без задержек</p>
+            {/* Карточка 1 - чёрная */}
+            <div className="bg-black rounded-xl p-6 text-center">
+              <h3 className="text-2xl font-bold text-white mb-2">Быстро</h3>
+              <p className="text-gray-300">Сайт за 3-5 дней, без задержек</p>
             </div>
-            <div className="bg-black p-6 rounded-xl">
-              <h3 className="text-4xl text-amber-50 font-bold mb-2">
-                Доступно
-              </h3>
-              <p className="text-amber-50">
+            {/* Карточка 2 - чёрная */}
+            <div className="bg-black rounded-xl p-6 text-center">
+              <h3 className="text-2xl font-bold text-white mb-2">Доступно</h3>
+              <p className="text-gray-300">
                 Цены ниже рынка, гарантия качества
               </p>
             </div>
-            <div className="bg-black p-6 rounded-xl">
-              <h3 className="text-4xl text-amber-50 font-bold mb-2">
-                Поддержка
-              </h3>
-              <p className="text-amber-50">14 дней бесплатных доработок</p>
+            {/* Карточка 3 - чёрная */}
+            <div className="bg-black rounded-xl p-6 text-center">
+              <h3 className="text-2xl font-bold text-white mb-2">Поддержка</h3>
+              <p className="text-gray-300">14 дней бесплатных доработок</p>
             </div>
           </div>
         </div>
